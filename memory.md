@@ -2,7 +2,7 @@
 
 Status notes for whoever picks this up next (Tommy or an AI assistant). Last updated 2026-11-04.
 
-**2026-12-11: new candidate idea**, dental & optometry records access. Read `dental-optometry-idea.md` (merged briefing, fact-check, comparison with this project). Original briefing is in `research/dental-briefing-original.md`. Both are PRIVATE (they name real clinics and a minor's medical history), so never copy them into `site/`. Nothing is built yet, and whether it replaces Heat Shut-off Check is undecided.
+**2026-12-11: new candidate idea**, dental & optometry records access. Read `dental-optometry-idea.md` (merged briefing, fact-check, comparison with this project). Original briefing is in `research/dental-briefing-original.md`. Both are PRIVATE (they name real clinics and a minor's medical history), so never copy them into `site/`. **DECIDED 2026-12-11: the capstone now focuses on the dental project. The heat site stays live as it is, with no new work.** Tommy is the only team member. His parent agreed to use the family story, on condition that everything is anonymous (no clinic names anywhere public). The plan is Part A of that file.
 
 ## Live website
 
