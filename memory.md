@@ -2,7 +2,7 @@
 
 Status notes for whoever picks this up next (Tommy or an AI assistant). Last updated 2026-11-04.
 
-**2026-12-11: new candidate idea**, dental & optometry records access. Moved 2026-12-11 to its own folder `~/Documents/GitHub/records-in-15-days/` (project name "Records in 15 Days"): `dental-optometry-idea.md` = plan, `web-plan.md` = website build plan. Both are PRIVATE (they name real clinics and a minor's medical history), so never copy them into `site/`. **DECIDED 2026-12-11: the capstone now focuses on the dental project. The heat site stays live as it is, with no new work.** Tommy is the only team member. His parent agreed to use the family story, on condition that everything is anonymous (no clinic names anywhere public). The plan is Part A of that file.
+**2026-12-11: new candidate idea**, dental & optometry records access. Moved 2026-12-11 to its own folder `~/Documents/GitHub/clearchart/` (project name "ClearChart"): `dental-optometry-idea.md` = plan, `web-plan.md` = website build plan. Both are PRIVATE (they name real clinics and a minor's medical history), so never copy them into `site/`. **DECIDED 2026-12-11: the capstone now focuses on the dental project. The heat site stays live as it is, with no new work.** Tommy is the only team member. His parent agreed to use the family story, on condition that everything is anonymous (no clinic names anywhere public). The plan is Part A of that file.
 
 ## Live website
 
