@@ -6,3 +6,7 @@ __pycache__/
 raw/asos/
 raw/alerts/
 raw/stations/
+
+# PRIVATE: names real clinics + a minor's medical history; this repo is public on GitHub
+dental-optometry-idea.md
+research/dental-briefing-original.md
